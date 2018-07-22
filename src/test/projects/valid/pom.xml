@@ -16,11 +16,12 @@
             <plugin>
                 <groupId>org.web3j</groupId>
                 <artifactId>web3j-maven-plugin</artifactId>
-                <version>0.3.1</version>
+                <version>0.3.2-SNAPSHOT</version>
                 <configuration>
                     <packageName>model</packageName>
                     <sourceDestination>src/test/generated</sourceDestination>
                     <nativeJavaType>true</nativeJavaType>
+                    <!--   <outputFormat>java,abi,bin</outputFormat> -->
                     <soliditySourceFiles>
                         <directory>src/test/resources</directory>
                         <includes>
